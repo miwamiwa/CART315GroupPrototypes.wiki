@@ -11,16 +11,14 @@ WASD to move, SPACE to jump, Click (Left mouse button) to kick nearby objects. O
 
 ### Playtest Response/Suggestions
 
-* Less subtle ball increase
-* Maybe a slight change in size. Relying colors to functions. 
-Number on the balls. 
-Environment change. Towards the middle of the earch, lava. 
-* Conveys well the ball-pit 
-* Some like the arrow. Others find it difficult 
-* Engaged by the search 
-* some feel it's too easy. But others like the casual search 
-* Sound effects 
-* feels like it's dragging out 
+* Make the ball increase less subtle. Maybe a slight change in size overtime. 
+* People either didn't use the jump or the kick very much. The jump doesn't do much, some spammed the kick a lot. 
+* Changing the aesthetics of the balls. Relying colors to functions. Number on the balls that corresponds to the floor level. Environment change going towards the middle of the earth, lava for example. 
+* The gameplay conveys well the ball-pit idea.
+* Some like the arrow and enjoys the casual search, but others find it makes it too easy. Maybe changing the timer depending on the level.
+* People feel engaged by the search. They do want to find the dog. At the beginning it's maybe not obvious but the arrow points them into the objective helps.
+* Sound effects would be interesting. Player calls out dog and dog barks to help player find them.
+* Feels like it's dragging out overtime because it's repetitive and people wonder if there is an end point and where it is.
 
 
 ### Group Reflections
