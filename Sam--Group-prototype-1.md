@@ -4,11 +4,11 @@ Ball Tower In this game the player must run across a large platform in a closed 
 
 In this prototype we chose to use the falling mechanic from my dog game prototype. During the playtest many players thought the fall was an interesting level transition, most were trying to move quickly from one level to the next and some suggested emphasizing that aspect of the game. One player enjoyed paying close attention to the fall, eventually finding a manner of falling into locations she couldn't otherwise access. While the platform we chose for this prototype doesn't really allow for that specific behaviour to happen, the fall itself now includes an important aspect of the gameplay as the player has a chance of seeing where the dog hits the ground before the balls cover his view. The game should also be quite fast-paced, so falling between levels will happen often, rewarding the player with the view of all the objects in the scene falling down to the next level.
 
-Design Questions
+### Design Questions
 
 How well does the search stand as a core mechanic? What kinds of player behaviours emerge from the ball physics and/or kicking that could lead to new mechanics to refine the game? Levels contain alot of randomness and range from rather uneventful to chaotic - at what point are players most interested in the game? Do they feel challenged? Overwhelmed? Are certain patterns in the randomness that stand out as interesting for play? Camera - how do players react to the camera position? Do players use the fall as an opportunity to locate the dog?
 
-Playtest questions
+### Playtest questions
 
 do you feel engaged by the search?
 do you feel engaged by the dog character?
@@ -22,7 +22,7 @@ what level/density did you find most enjoyable?
 what's a situation/encounter with the moving balls that you found interesting? annoying?
 how's the view?
 
-FEEDBACK
+### FEEDBACK
 
 Most testers enjoyed the dog character and the search
 Difficulty progression comes off as subtle but comes to be noticed eventually
