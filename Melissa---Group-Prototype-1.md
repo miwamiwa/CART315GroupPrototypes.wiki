@@ -23,5 +23,4 @@ WASD to move, SPACE to jump, Click (Left mouse button) to kick nearby objects. O
 
 ### Group Reflections
 
-*
-*
+We were expecting at least one person to be more entertained by the mechanics of kicking instead of reaching the objective and it was the case, but most of the people were more driven by the search. For those driven by the search, the arrow made it too easy for them. We could change the frequency and time interval it appears. The difference between levels is too subtle, so it either extends the game for too long making some wonder where the end of the game is, or people don't notice the change in the amount of balls until many levels later. Many adjustments could be made in terms of progression and level design, but as a prototype I think it was effective.
