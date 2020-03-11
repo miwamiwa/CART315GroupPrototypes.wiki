@@ -25,8 +25,8 @@ WASD to move and Space to jump.
 * Having less of a zoom out and make it not pause the score so you have to avoid the balls falling to the other side during the switch as well. (If the respawn worked better).
 * People liked the zoom out so you can see that it's a dog. 
 * Would be interesting to interact with the balls. 
-* Maybe adding Fleas AI
-* Tasty looking pepperonis. 
+* Maybe adding Fleas AI that also robs you from your pepperonis.
+* Yes, the pepperonis are tasty-looking. 
 * One playtester didn't really have the incentive to avoid the bubbles and just tried to collect the pepperoni at first but picked up on having to be careful because of the score later on.
 * Dog rotating by itself on an interval/random is unexpected and more interesting.
 * Bug: Someone just flew off to the sunset because of the respawn in front.
