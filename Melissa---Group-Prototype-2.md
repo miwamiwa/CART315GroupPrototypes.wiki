@@ -17,7 +17,7 @@ WASD to move and Space to jump.
 ### Playtest Response/Suggestions
 
 * Very funny. Very weird. 
-* Harsh penalty from being touched by the soap (-5 pepperonis), maybe -3 would be better. Every time you collect pepperoni you feel like you're getting robbed because of the pile of bubbles coming at you. 
+* Harsh penalty from being touched by the soap (-5 pepperonis), maybe -3 would be better. Every time you collect pepperoni you feel like you're getting _**robbed **_because of the penalty by pile of bubbles coming at you. 
 * Feels compelled to collect the pepperonis definitely. Someone that doesn't like pepperonis might be less inclined. 
 * People unanimously liked the fact that it's endless.
 * Some were not sure about the replayability but it has entertainment value, it's gratifying to collect pepperonis.
