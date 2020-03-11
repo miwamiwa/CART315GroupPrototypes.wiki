@@ -7,18 +7,24 @@ WASD to move and Space to jump.
 
 ### Playtest Questions
 
-*
-*
-*
-*
-*
+* Do players stay motivated playing a scuffed game? 
+* Are players 
+* 
+* 
+* 
 
 ### Playtest Response/Suggestions
 
-*
-*
-*
-*
-*
+* very funny. Very weird. 
+* harsh penalty, everytime you collect pepperoni. 
+* feel compelled to collect the pepperonis definitely. someone that doesn't like pepperonis might be less inclined
+* likes the fact that it's endless
+* sfx or sound effects. Munching the pepperoni 
+* less of a zoom out and it doesn't pause the score so you have to avoid the balls falling to the other side 
+* not sure about the replayability but has entertainment value, gratifying to collect 
+* would be interesting to interact with the balls
+* Fleas AI
+* Tasty looking pepperonis
+
 
 ### Group Reflections
