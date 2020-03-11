@@ -16,12 +16,12 @@ WASD to move and Space to jump.
 ### Playtest Response/Suggestions
 
 * Very funny. Very weird. 
-* Harsh penalty (-5), maybe 3, everytime you collect pepperoni you get robbed because of the pile of bubbles. 
+* Harsh penalty (-5), maybe (-3), everytime you collect pepperoni you get robbed because of the pile of bubbles. 
 * Feels compelled to collect the pepperonis definitely. Someone that doesn't like pepperonis might be less inclined. 
 * Likes the fact that it's endless
 * Adding particle effects or sound effects. Munching the pepperoni or bubbles washing sound. 
 * Having less of a zoom out and make it not pause the score so you have to avoid the balls falling to the other side during the switch as well. 
-* not sure about the replayability but has entertainment value, gratifying to collect pepperonis.
+* Not sure about the replayability but has entertainment value, gratifying to collect pepperonis.
 * Would be interesting to interact with the balls. 
 * Fleas AI
 * Tasty looking pepperonis. 
@@ -29,7 +29,7 @@ WASD to move and Space to jump.
 * likes the zoom out so you can see that it's a dog. 
 * someone doesn't really have the incentive to avoid the bubbles and just try to collect the pepperoni. 
 * dog rotates by itself is unexpected and more interesting.
-* more features would make it more interesting 
+* More features would make it more interesting but they said they could play for hours. 
 * Bug: the whole dog and everything disappeared after the switch. 
 * Bug: someone jumped off during the switch and was stuck because of the respawn. 
 
