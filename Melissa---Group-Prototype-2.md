@@ -30,7 +30,6 @@ WASD to move and Space to jump.
 * Tasty looking pepperonis. 
 * One playtester didn't really have the incentive to avoid the bubbles and just tried to collect the pepperoni at first but picked up on having to be careful because of the score later on.
 * Dog rotating by itself on an interval/random is unexpected and more interesting.
-
 * Bug: Someone just flew off to the sunset because of the respawn in front.
 * Bug: the whole dog and everything disappeared after the switch.  (It's like if the dog fell, collider problems?, and we were only seeing an empty skybox... after a while we saw the player just falling straight down into the abyss)
 * Bug: someone jumped off during the switch and was stuck because of the respawn. 
