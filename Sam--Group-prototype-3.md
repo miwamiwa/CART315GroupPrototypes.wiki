@@ -1,7 +1,9 @@
 ## Dog Factory
 
 It's panic mode at the dog factory! Dog food, balls and dogs are all being sent to the same room and the struggle is real. Dogs are attracted by balls of their own color, but they are also even more attracted by the dog food. Try to lead the dogs back to their respective boxes by kicking the balls towards them.
+
 Press WASD to move, Space to jump, P to powermove/kick.
+
 Push the buttons on the platform above to spawn more dogs and balls.
 
 ### Questions for the playtesters
