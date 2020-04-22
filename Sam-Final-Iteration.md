@@ -17,26 +17,26 @@ In this final iteration of Ball Tower, we made four main changes:
 REFERENCES
 
 ASSETS
-Character + Materials for Floor + Wall:
-Invector-3rdPersonController_LITE from the Asset Store
-Crate Texture from Luke.RUSTLTD
-https://opengameart.org/content/3-crate-textures-w-bump-normal
-Other Textures/Models were made by us
-FONTS
-Controls & General Text:
-Fjalla One by Sorkin Type
-https://fonts.google.com/specimen/Fjalla+One?query=fja
-Countdown & Floor Numbers:
-Sports Ball by Zephram
-https://www.dafont.com/sportsball.font
-Title:
-BN Suck My Balls by Ben's Fonts
-https://www.dafont.com/bn-suck-my-balls.font
+-Character + Materials for Floor + Wall:
+-Invector-3rdPersonController_LITE from the Asset Store
+-Crate Texture from Luke.RUSTLTD
+-https://opengameart.org/content/3-crate-textures-w-bump-normal
+-Other Textures/Models were made by us
+-FONTS
+-Controls & General Text:
+-Fjalla One by Sorkin Type
+-https://fonts.google.com/specimen/Fjalla+One?query=fja
+-Countdown & Floor Numbers:
+-Sports Ball by Zephram
+-https://www.dafont.com/sportsball.font
+-Title:
+-BN Suck My Balls by Ben's Fonts
+-https://www.dafont.com/bn-suck-my-balls.font
 
 
 SOUNDS:
-Whistling SFX adapted from:
-https://www.youtube.com/watch?v=sCzRVvu9XeY
-Dog cry SFX from:
-https://www.youtube.com/watch?v=GJFUDwfd974
-Dog bark SFX is a stock sound Pippin Barr provided in his class CART 263
+-Whistling SFX adapted from:
+-https://www.youtube.com/watch?v=sCzRVvu9XeY
+-Dog cry SFX from:
+-https://www.youtube.com/watch?v=GJFUDwfd974
+-Dog bark SFX is a stock sound Pippin Barr provided in his class CART 263
