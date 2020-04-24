@@ -16,7 +16,7 @@ CONTROLS: [WASD] to move, [SPACE] to jump, [P] to whistle, [O] to powermove.
 #### ASSETS 
 - Character + Materials for Floor + Wall: Invector-3rdPersonController_LITE from the Asset Store 
 - Crate Texture from Luke.RUSTLTD https://opengameart.org/content/3-crate-textures-w-bump-normal 
-- Other Textures/Models were made by us 
+- Other UI/Textures/Models were made by us 
 
 #### FONTS 
 - Controls & General Text: Fjalla One by Sorkin Type https://fonts.google.com/specimen/Fjalla+One?query=fja 
