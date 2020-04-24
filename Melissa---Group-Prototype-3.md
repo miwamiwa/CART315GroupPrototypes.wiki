@@ -6,6 +6,8 @@ Press WASD to move, Space to jump, P to powermove/kick.
 
 Push the buttons on the platform above to spawn more dogs and balls.
 
+### Devlog
+
 This prototype joined the dog concept from Sam's prototype and large wall buttons with color coordination from my prototype. This prototype was supposed to be a 2-player game at first, one player would be on the platform pressing the buttons and the other one would be at the lower level trying to clean up the mess they've created. Because of the circumstances of being stuck at home, we figured it would be bothersome for every playtester to find a second player to play with therefore we reduced the scope for convenience. It was difficult to find a goal for the game as it felt very chaotic. The chaotic feeling was really entertaining to observe but it was hard to come up with an idea that would give it a more concise goal, making it more game-like. Therefore we added the concept of "sheepherder" where people would have to separate the dogs by their colors. Also, in this prototype, we introduced an AI movement to the dog so it would move around and prioritizing eating the pepperoni-looking dog food over chasing after the balls. 
 
 ### Playtest Questions
