@@ -6,9 +6,7 @@ CONTROLS: [WASD] to move, [SPACE] to jump, [P] to whistle, [O] to powermove.
 
 
 ### Devlog
-
-
-
+We added an ending screen, two of them actually: a winning screen and an losing screen. The losing screen displays the last level that the player reached before the time ran out to serve as a progression bookmark. Furthermore, a generous timer which serves as the incentive the players needed to keep playing and reach the end. The timer's UI was made using photoshop. The whistle now has priority over other sound so it wouldn't get buried by the balls colliding sounds. And finally, the powermove's strength has been increased according to the level reached.
 
 
 ### References
