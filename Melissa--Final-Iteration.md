@@ -1,6 +1,7 @@
 ## Balltower Final Build
 
 In this game you must find your dog who is running loose on a floor full of balls​​. Jump, whistle, and blast balls out of the way to locate your favorite fella before time runs out! You can also collect arrow crates that will temporarily point you towards your doggo. Each time you reach your dog, the platform falls and a new level start with more balls hiding your dog from view. Enjoy!​
+
 CONTROLS: [WASD] to move, [SPACE] to jump, [P] to whistle, [O] to powermove.
 
 
